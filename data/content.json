@@ -1,0 +1,22 @@
+{
+  "site": {
+    "tagline": "Portfolio 2026"
+  },
+  "hero": {
+    "taglineHighlight": "LLM-powered",
+    "freelanceNote": "Open to backend, platform, AI engineering, and DevOps opportunities.",
+    "availableLabel": "Available for opportunities",
+    "pills": ["Backend Engineering", "Distributed Systems", "LLM & AI Agents", "CI/CD & DevOps"],
+    "specialistStat": { "value": "Backend + AI", "label": "Specialist" }
+  },
+  "interstitial": {
+    "availabilityLabel": "Availability",
+    "basedInLabel": "Based in",
+    "statLabels": ["Years\nexperience", "Production\nsystems", "Projects\nshipped"]
+  },
+  "footer": {
+    "eyebrow": "Open to backend, platform, AI engineering, and DevOps roles",
+    "ctaLines": ["Scalable systems", "built for"],
+    "ctaAccent": "production."
+  }
+}

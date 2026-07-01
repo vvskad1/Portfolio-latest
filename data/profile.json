@@ -1,0 +1,222 @@
+{
+  "name": {
+    "first": "Venkata Sai Krishna",
+    "last": "Aditya Vatturi",
+    "full": "Venkata Sai Krishna Aditya Vatturi"
+  },
+  "email": "vvskad1@gmail.com",
+  "tagline": "Building scalable backend systems and LLM-powered applications that ship to production.",
+  "description": "Backend engineer with 3+ years building distributed production systems at JPMorgan Chase, now focused on the intersection of backend engineering and LLM applications — building agents, RAG pipelines, and inference systems that work reliably in production.",
+  "roles": {
+    "short": "Backend Engineer",
+    "detailed": "Backend Engineer | Distributed Systems | LLM Applications"
+  },
+  "location": {
+    "based": "San Francisco, CA",
+    "availability": "SF Bay Area / Remote / Relocate"
+  },
+  "available": true,
+  "bio": "Backend engineer with 3+ years building distributed production systems at JPMorgan Chase, where I owned CI/CD infrastructure, microservices, and cloud deployment for systems handling millions of banking customers. Now focused on the intersection of backend engineering and LLM applications — building agents, RAG pipelines, and inference systems that work reliably in production. M.S. Computer Science, CSUEB, May 2026, GPA 3.9.",
+  "stats": [
+    { "value": "3+", "label": "Years Experience" },
+    { "value": "25+", "label": "Production Systems" },
+    { "value": "10+", "label": "Projects Shipped" }
+  ],
+  "skills": [
+    "Python",
+    "Java",
+    "TypeScript",
+    "FastAPI",
+    "Spring Boot",
+    "Kubernetes",
+    "Docker",
+    "AWS",
+    "React",
+    "PostgreSQL",
+    "Redis",
+    "LLM",
+    "RAG",
+    "Prompt Engineering",
+    "CI/CD",
+    "Terraform",
+    "Prometheus",
+    "Grafana",
+    "Distributed Systems",
+    "Next.js"
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "Software Development Engineer",
+      "company": "JP Morgan Chase",
+      "companyShort": "JP MORGAN CHASE",
+      "type": "Full-time",
+      "location": "Hyderabad, India",
+      "period": "Jun 2021",
+      "periodEnd": "Jul 2024",
+      "bullets": [
+        "Engineered 25+ distributed Java and Python microservices handling 50K+ requests/month for millions of banking customers, owning services end to end from architecture through production deployment.",
+        "Built and maintained CI/CD pipelines using Docker, Kubernetes, and GitHub Actions, standardizing automated build, test, and deployment workflows across the engineering organization.",
+        "Administered Kubernetes-based build farm on Linux, configuring horizontal auto-scaling for distributed worker pools and performing cluster-level troubleshooting under peak load.",
+        "Implemented circuit breakers, retry logic, and graceful degradation across production services, collaborating with SRE teams to reduce mean recovery time and maintain platform reliability during traffic spikes.",
+        "Built data pipelines and internal tooling used by engineering teams, reducing manual toil and improving developer experience across the platform.",
+        "Automated infrastructure provisioning with Terraform and infrastructure-as-code practices, making environments reproducible and deployment processes consistent.",
+        "Participated in on-call rotation, leading root cause analysis on live incidents and implementing preventive fixes so the same class of failure could not recur.",
+        "Used GitHub Copilot in 2023–2024 for AI-assisted code generation, test planning, and documentation, improving development velocity across the team."
+      ],
+      "desc": "End-to-end ownership of distributed Java and Python microservices, CI/CD pipelines, and cloud infrastructure for banking systems handling millions of customers.",
+      "tech": ["Python", "Java", "Docker", "Kubernetes", "GitHub Actions", "Terraform", "AWS", "PostgreSQL", "Redis", "REST APIs", "Linux", "CI/CD", "Prometheus", "Grafana"]
+    },
+    {
+      "id": 2,
+      "role": "Software Engineering Intern",
+      "company": "Accoladi",
+      "companyShort": "ACCOLADI",
+      "type": "Internship",
+      "location": "California, USA",
+      "period": "Jun 2025",
+      "periodEnd": "Aug 2025",
+      "bullets": [
+        "Built a Python/FastAPI RESTful API backend from scratch with PostgreSQL, including authentication, multi-tenant isolation, and full CI/CD pipeline via GitHub Actions.",
+        "Reduced P95 latency by 30% (650ms to 450ms) serving 3K+ MAU through systematic profiling and targeted database and caching optimizations.",
+        "Built React/TypeScript frontend and partnered directly with the founder to translate product requirements into working features.",
+        "Established automated testing standards with coverage reporting and static analysis gates across the engineering team."
+      ],
+      "desc": "Built backend API, frontend, and CI/CD pipeline from scratch; reduced P95 latency 30% for a 3K+ MAU product.",
+      "tech": ["Python", "FastAPI", "PostgreSQL", "React", "TypeScript", "GitHub Actions", "Redis", "Docker"]
+    },
+    {
+      "id": 3,
+      "role": "Student Assistant — Backend Systems Engineering",
+      "company": "California State University, East Bay",
+      "companyShort": "CSUEB",
+      "type": "Academic",
+      "location": "Hayward, CA",
+      "period": "Oct 2025",
+      "periodEnd": "May 2026",
+      "bullets": [
+        "Built distributed AI workflow infrastructure in Python, FastAPI, and PostgreSQL supporting 8+ concurrent research workloads with fault isolation.",
+        "Instrumented services with structured logging and Prometheus-compatible observability, surfacing pipeline failures before researchers noticed them.",
+        "Applied Claude Code and GitHub Copilot for AI-assisted development, contributing team documentation on AI-assisted workflows."
+      ],
+      "desc": "Built distributed AI workflow infrastructure and observability tooling supporting research workloads at CSUEB.",
+      "tech": ["Python", "FastAPI", "PostgreSQL", "Prometheus", "Docker", "Claude Code", "GitHub Copilot"]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Distributed Task Queue",
+      "subtitle": "Production-Grade Job Processing",
+      "type": "Backend Systems",
+      "link": "https://github.com/vvskad1",
+      "image": "/assets/project-artgenio1.png",
+      "tech": ["Python", "Celery", "Redis", "PostgreSQL", "Kubernetes", "Prometheus", "Grafana"],
+      "desc": "A production-grade distributed job processing system with priority queues, exactly-once processing guarantees, and dynamic Kubernetes worker auto-scaling, validated across a 10K job fault injection stress run."
+    },
+    {
+      "id": 2,
+      "title": "API Gateway & Rate Limiter",
+      "subtitle": "High-Throughput Java Gateway",
+      "type": "Backend Systems",
+      "link": "https://github.com/vvskad1",
+      "image": "/assets/project-easyfolio1.png",
+      "tech": ["Java", "Spring Boot", "Redis", "AWS", "Terraform", "Docker"],
+      "desc": "A high-throughput Java/Spring Boot API gateway handling 50K+ requests/minute at sub-10ms overhead, provisioned on AWS with Terraform and instrumented with distributed tracing."
+    },
+    {
+      "id": 3,
+      "title": "LoRA Fine-Tuning Pipeline",
+      "subtitle": "End-to-End LLM Fine-Tuning",
+      "type": "LLM / AI",
+      "link": "https://github.com/vvskad1",
+      "image": "/assets/project-artgenio1.png",
+      "tech": ["Python", "PyTorch", "Llama 3.1", "vLLM", "Weights & Biases", "Docker"],
+      "desc": "An end-to-end LLM fine-tuning pipeline for Llama 3.1 8B that improved Spider benchmark accuracy from 41% to 63%, served with vLLM for 6.2x throughput vs standard HuggingFace serving."
+    },
+    {
+      "id": 4,
+      "title": "Hybrid Vector RAG System",
+      "subtitle": "Dense + Reranking Retrieval",
+      "type": "LLM / AI",
+      "link": "https://github.com/vvskad1",
+      "image": "/assets/project-easyfolio1.png",
+      "tech": ["Python", "LangChain", "RAG", "Reranking", "PostgreSQL", "Vector Search"],
+      "desc": "A hybrid retrieval pipeline combining dense vector search with a reranking layer, improving top-5 recall from 0.71 to 0.88 on a 200-question gold evaluation set using LangChain."
+    },
+    {
+      "id": 5,
+      "title": "VitaLedger — Healthcare AI",
+      "subtitle": "Cal Hacks 12.0 Hackathon",
+      "type": "LLM / AI",
+      "link": "https://github.com/vvskad1",
+      "image": "/assets/project-artgenio1.png",
+      "tech": ["Python", "FastAPI", "Llama 3.1", "RAG", "PostgreSQL", "Docker"],
+      "desc": "Cal Hacks 12.0 — an LLM-powered document extraction pipeline built in 36 hours using Llama 3.1, RAG, and structured prompting for healthcare data ingestion."
+    },
+    {
+      "id": 6,
+      "title": "Multi-Agent Workflow Engine",
+      "subtitle": "Stateful Multi-Agent Orchestration",
+      "type": "LLM / AI",
+      "link": "https://github.com/vvskad1",
+      "image": "/assets/project-easyfolio1.png",
+      "tech": ["Python", "FastAPI", "LangGraph", "Next.js", "PostgreSQL", "Redis", "Docker"],
+      "desc": "A multi-agent orchestration system in Python/FastAPI with Next.js frontend, TDD, event sourcing, and stateful agent sessions via LangGraph."
+    }
+  ],
+  "publications": [
+    {
+      "id": 1,
+      "title": "25+ Distributed Systems at JPMC",
+      "platform": "Production",
+      "year": "2024",
+      "link": "https://github.com/vvskad1",
+      "desc": "Built and operated 25+ distributed Java and Python microservices handling 50K+ requests/month for millions of banking customers at JPMorgan Chase, owning services end to end."
+    },
+    {
+      "id": 2,
+      "title": "30% P95 Latency Reduction",
+      "platform": "Accoladi",
+      "year": "2025",
+      "link": "mailto:vvskad1@gmail.com",
+      "desc": "Reduced P95 API latency from 650ms to 450ms serving 3K+ monthly active users through systematic profiling and targeted database and caching optimizations."
+    },
+    {
+      "id": 3,
+      "title": "41% → 63% Fine-Tuning Accuracy",
+      "platform": "Research",
+      "year": "2025",
+      "link": "https://github.com/vvskad1",
+      "desc": "LoRA fine-tuning of Llama 3.1 8B on Spider text-to-SQL benchmark, improving accuracy from 41% to 63% with vLLM serving delivering 6.2x throughput vs HuggingFace baseline."
+    },
+    {
+      "id": 4,
+      "title": "0.71 → 0.88 RAG Recall Improvement",
+      "platform": "Research",
+      "year": "2025",
+      "link": "https://github.com/vvskad1",
+      "desc": "Hybrid retrieval pipeline combining dense vector search with a reranking layer, improving top-5 recall from 0.71 to 0.88 on a 200-question gold evaluation set."
+    },
+    {
+      "id": 5,
+      "title": "10K Job Stress Run — Zero Duplicates",
+      "platform": "Systems",
+      "year": "2025",
+      "link": "https://github.com/vvskad1",
+      "desc": "Distributed task queue with exactly-once processing guarantees validated across a 10K job fault injection stress run with zero duplicate executions and full recovery from worker failures."
+    },
+    {
+      "id": 6,
+      "title": "500+ Concurrent Users on AI Platform",
+      "platform": "Systems",
+      "year": "2025",
+      "link": "https://github.com/vvskad1",
+      "desc": "Multi-agent AI interview platform handling 500+ concurrent users with stateful session management via LangGraph and event-sourced audit trails."
+    }
+  ],
+  "socials": [
+    { "label": "GitHub",   "href": "https://github.com/vvskad1" },
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/vvs-krishna-aditya-2002vvsk" }
+  ]
+}
